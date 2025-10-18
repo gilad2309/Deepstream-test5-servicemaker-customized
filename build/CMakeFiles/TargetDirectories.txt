@@ -1,0 +1,3 @@
+/home/gilad/deepstream/deepstream-7.1/service-maker/sources/apps/cpp/deepstream_test5_app/build/CMakeFiles/deepstream-test5-app.dir
+/home/gilad/deepstream/deepstream-7.1/service-maker/sources/apps/cpp/deepstream_test5_app/build/CMakeFiles/edit_cache.dir
+/home/gilad/deepstream/deepstream-7.1/service-maker/sources/apps/cpp/deepstream_test5_app/build/CMakeFiles/rebuild_cache.dir
